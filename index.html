@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Guess My Number</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="card">
+      <div class="top">
+        <span class="jp">数当てゲーム</span>
+        <button class="btn again">Again!</button>
+      </div>
+
+      <h1>Guess My Number</h1>
+      <p class="between">Between 1 and 20</p>
+      <div class="number">?</div>
+
+      <div class="controls">
+        <input type="number" class="guess" min="1" max="20" />
+        <button class="btn check">Check!</button>
+      </div>
+
+      <p class="message">Start guessing...</p>
+
+      <div class="stats">
+        <span>💯 Score: <strong class="score">20</strong></span>
+        <span>🥇 Highscore: <strong class="highscore">0</strong></span>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
